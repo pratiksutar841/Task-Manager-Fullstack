@@ -2,6 +2,9 @@
 
 TaskFlow is a production-quality, elegant, and responsive fullstack Task Manager dashboard built with Django (backend) and React (frontend). It features a sleek glassmorphic UI, real-time status updates, database seeding capabilities, and comprehensive validation.
 
+![TaskFlow Dashboard](screenshot.png)
+
+
 ## Tech Stack
 - **Backend**: Python 3.x, Django, Django REST Framework, django-cors-headers, SQLite (Database)
 - **Frontend**: React, Axios, Lucide Icons, Vanilla CSS (Glassmorphism design system)
